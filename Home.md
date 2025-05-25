@@ -4,5 +4,5 @@ You can try the live version here:
 http://wb-demo-site-676206918971.s3-website-ap-northeast-1.amazonaws.com/
 
 
-![2025-05-25_12h38_16](https://github.com/user-attachments/assets/556aa1e5-054b-4578-bf68-1330e4191132)
-![2025-05-25_11h33_05](https://github.com/user-attachments/assets/9dbce1f0-9d03-420a-b0da-aaf04ee5cbce)
+![2025-05-25_21h19_12](https://github.com/user-attachments/assets/690119ab-f822-4d99-87d4-48441966ac93)
+![2025-05-25_21h19_57](https://github.com/user-attachments/assets/30ef48b6-5032-4366-9673-c6b54e6b9cfd)
